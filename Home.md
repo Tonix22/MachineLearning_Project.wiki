@@ -4,4 +4,4 @@ Resources
 
 * [Build a Zerg Bot with PySC2 2.0](https://itnext.io/build-a-zerg-bot-with-pysc2-2-0-295375d2f58e)
 
-* [Psuedo Official Documentation] https://github.com/Blizzard/s2client-proto/blob/master/docs/protocol.md
+* [Psuedo Official Documentation](https://github.com/Blizzard/s2client-proto/blob/master/docs/protocol.md)
