@@ -8,4 +8,23 @@ A map with 2 Marines and an endless supply of Mineral Shards. Rewards are earned
 
 ## Hill climbing
 
+
+```{r, eval = TRUE}
+Algo (Hill Climbing):
+    bestEval = -INF
+    currentNode = startNode
+    bestNode = None
+    for MAX times:
+        if EVAL(currentNode) > bestEval:
+            bestEval = EVAL(currentNode)
+            bestNode = currentNode
+        L = NEIGHBORS(currentNode)
+        tempMaxEval = -INF
+        for all x in L:
+            if EVAL(x) > tempMaxEval:
+                currentNode = x
+                tempMaxEval = EVAL(x)
+    return currentNode
+```
+
 ## Simulated Annealing
