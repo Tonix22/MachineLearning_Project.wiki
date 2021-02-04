@@ -9,6 +9,7 @@ A map with 2 Marines and an endless supply of Mineral Shards. Rewards are earned
 ## Hill climbing
 
 [Hill Climbing Algorithm --> Computerphile](https://www.youtube.com/watch?v=oSdPmxRCWws)
+[MIT COURSEWARE] https://www.youtube.com/watch?v=j1H3jAAGlEA&t=1560s
 
 ```{r, eval = TRUE}
 Algo (Hill Climbing):
