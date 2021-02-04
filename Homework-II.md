@@ -31,3 +31,6 @@ Algo (Hill Climbing):
 ```
 
 ## Simulated Annealing
+Based on temodynamics models of cristalization
+
+[UVP - OPTIMIZACIÓN HEURÍSTICA POR CRISTALIZACIÓN SIMULADA](https://www.youtube.com/watch?v=wtw_B_3lrjE)
