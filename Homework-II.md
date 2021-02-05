@@ -32,5 +32,6 @@ Algo (Hill Climbing):
 
 ## Simulated Annealing
 Based on temodynamics models of cristalization
+[Sudoku Code example](https://github.com/challengingLuck/youtube/blob/master/sudoku/sudoku.py)
 
 [UVP - OPTIMIZACIÓN HEURÍSTICA POR CRISTALIZACIÓN SIMULADA](https://www.youtube.com/watch?v=wtw_B_3lrjE)
