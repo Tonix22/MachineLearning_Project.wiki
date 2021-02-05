@@ -38,3 +38,28 @@ Based on temodynamics models of cristalization
 [Sudoku Code example](https://github.com/challengingLuck/youtube/blob/master/sudoku/sudoku.py)
 
 [UVP - OPTIMIZACIÓN HEURÍSTICA POR CRISTALIZACIÓN SIMULADA](https://www.youtube.com/watch?v=wtw_B_3lrjE)
+
+```{r, eval = TRUE}
+Algo(simulated annealing):
+    for Temp=Tmax to Tmin
+
+        #************CURRENT***********#
+        Energy_current = E(Current) # Function cost at given point
+
+        #************NEXT***********#
+        N = Next(c) # go for next neighbour
+        Energy_Flanders = E(Next) # Function cost at Flanders
+        
+        #************DELTA***********#
+        Delta_Energy = Energy_Flanders - Energy_current
+        
+        #************UPDATE***********#
+        if(Delta_Energy >0): # if positive 
+            Current = Next
+        
+        #************CHANCE***********#
+        #Delta was negative, lets give another chance and 
+        #throw a probabilistic shot, maybe we update current 
+        else if (e^(Delta_Energy/Temp) > rand(0,1)):
+            Current = Next
+```
