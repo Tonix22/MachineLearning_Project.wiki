@@ -8,9 +8,9 @@ Description
 A map with 2 Marines and an endless supply of Mineral Shards. Rewards are earned by moving the Marines to collect the Mineral Shards, with optimal collection requiring both Marine units to be split up and moved independently. Whenever all 20 Mineral Shards have been collected, a new set of 20 Mineral Shards are spawned at random locations (at least 2 units away from all Marines).
 
 ## Simulated Annealing
-[The simulated annealing algorithm explained with an analogy to a toy](https://www.youtube.com/watch?v=eBmU1ONJ-os)
 
 Based on temodynamics models of cristalization
+[Boltz Man Distro](https://en.wikipedia.org/wiki/Boltzmann_distribution)
 
 ```{r, eval = TRUE}
 Algo(simulated annealing):
@@ -46,7 +46,8 @@ in a local maxima o minima.
 Just random guessing is called **random walk**
 
 ### Links
-* [Boltz Man Distro](https://en.wikipedia.org/wiki/Boltzmann_distribution)
+* [The simulated annealing algorithm explained with an analogy to a toy](https://www.youtube.com/watch?v=eBmU1ONJ-os)
+
 * [Sudoku Code example](https://github.com/challengingLuck/youtube/blob/master/sudoku/sudoku.py)
 
 * [UVP - OPTIMIZACIÓN HEURÍSTICA POR CRISTALIZACIÓN SIMULADA](https://www.youtube.com/watch?v=wtw_B_3lrjE)
