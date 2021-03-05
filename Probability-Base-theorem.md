@@ -9,6 +9,8 @@
 
 <img src="https://latex.codecogs.com/gif.latex?P(A|B)&space;=&space;\frac{P(A&space;\cap&space;B)}{P(B)}" title="P(A|B) = \frac{P(A \cap B)}{P(B)}" />
 
+[[images/ADadoB.jpg | height = 500px]]
+
 Dicho de otra forma
 
 <img src="https://latex.codecogs.com/gif.latex?P(Efecto|Causa)&space;=&space;\frac{P(Efecto&space;\cap&space;Causa)}{P(Causa)}" title="P(Efecto|Causa) = \frac{P(Efecto \cap Causa)}{P(Causa)}" />
