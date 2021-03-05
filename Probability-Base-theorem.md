@@ -47,9 +47,11 @@ Evento B dado A
 
 <img src="https://latex.codecogs.com/gif.latex?P(B|A)&space;=&space;\frac{P(B\cap&space;A)}{P(A)}" title="P(B|A) = \frac{P(B\cap A)}{P(A)}" />
 
-Podemos Igular ambas ecuaciones con el siguiente termino
+Podemos Igualar ambas ecuaciones con el siguiente termino
 
 <img src="https://latex.codecogs.com/gif.latex?P(A\cap&space;B)=P(B\cap&space;A)" title="P(A\cap B)=P(B\cap A)" />
+
+Se genera la igualdad de ambas por la intersección
 
 <img src="https://latex.codecogs.com/gif.latex?P(A|B)*P(B)&space;=&space;P(B|A)*P(A)" title="P(A|B)*P(B) = P(B|A)*P(A)" />
 
