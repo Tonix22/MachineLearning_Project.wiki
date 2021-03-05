@@ -66,3 +66,19 @@ Se genera la igualdad de ambas por la intersección
 
 Dado la siguiente ecuación podemos pensar de la siguiente forma, tengo un escenario o juego con cierto numero de posibles movidas, las cuales pueden estar acotadas por una cierta estrategia. Para saber el numero de casos favorables, es necesario correr multiples veces el mismo escenario, para saber cuantas veces se cumple dicha condicion y cuantas no, de esta forma iremos calculando las probabilidades.  
 
+## D-Separation
+Esta definición puede ser más general mediante la definición de la "d" de separación de dos nodos, donde d es direccional
+
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Diagram_of_a_Markov_blanket.svg/225px-Diagram_of_a_Markov_blanket.svg.png" alt="drawing" width="200"/>
+
+Sea P un camino (es decir, una colección de aristas, que es como un camino, pero cada una de cuyas aristas pueden tener cualquier dirección) de un nodo de u a v. Entonces P se dice que es d-separado por un conjunto de nodos Z si y sólo si (al menos) uno de cumple lo siguiente:
+
+1. P contiene una cadena dirigida, x ... ← m ← … y o y … → m → … x , de manera tal que el nodo medio de m está en Z.
+2. P contiene una divergencia, x ... ← m → … y , de manera tal que el nodo medio de m está en Z.
+3. P contiene una convergencia, x ... →  m ← … y de manera tal que el nodo medio de m está en Z.
+
+Así, u y v se dice que están d-separados por Z si todas las rutas entre ellos son d-separados. Si U y V no son d-separados, se les llama d-conectado. 
+
+
+
