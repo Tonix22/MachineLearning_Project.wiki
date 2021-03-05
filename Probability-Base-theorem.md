@@ -35,7 +35,28 @@ P(A|B3) = 0.
 Segun la fenomenologia, es cómun preguntar la probabilidad de un effecto dado una causa, pero se puede invertir el analisis?
 puedo yo preguntar cual sera la probabiliad de mi causa si llegara a tener un efecto?. Estariamos de cierta forma anticipando. Para esto surge el teorema de bayes. 
 
-[[images/Visualizacionbayes.png| height = 80px]]
+[[images/Visualizacionbayes.png| height = 200px]]
+
+Demonstración del teorema
+
+Evento A dado B
+
+<img src="https://latex.codecogs.com/gif.latex?P(A|B)&space;=&space;\frac{P(A\cap&space;B)}{P(B)}" title="P(A|B) = \frac{P(A\cap B)}{P(B)}" />
+
+Evento B dado A
+
+<img src="https://latex.codecogs.com/gif.latex?P(B|A)&space;=&space;\frac{P(B\cap&space;A)}{P(A)}" title="P(B|A) = \frac{P(B\cap A)}{P(A)}" />
+
+Podemos Igular ambas ecuaciones con el siguiente termino
+
+<img src="https://latex.codecogs.com/gif.latex?P(B\cap&space;A)&space;=&space;P(A\cap&space;B)" title="P(B\cap A) = P(A\cap B)" />
+
+<img src="https://latex.codecogs.com/gif.latex?P(A|B)*P(B)=&space;P(B|A)*P(A)" title="P(A|B)*P(B)= P(B|A)*P(A)" />
+
+**Theorema de bayes**
+
+<img src="https://latex.codecogs.com/gif.latex?P(A|B)=&space;\frac{P(B|A)*P(A)}{P(B)}" title="P(A|B)= \frac{P(B|A)*P(A)}{P(B)}" />
+
 
 
 
