@@ -51,6 +51,8 @@ Podemos Igular ambas ecuaciones con el siguiente termino
 
 <img src="https://latex.codecogs.com/gif.latex?P(A\cap&space;B)=P(B\cap&space;A)" title="P(A\cap B)=P(B\cap A)" />
 
+<img src="https://latex.codecogs.com/gif.latex?P(A|B)*P(B)&space;=&space;P(B|A)*P(A)" title="P(A|B)*P(B) = P(B|A)*P(A)" />
+
 **Theorema de bayes**
 
 <img src="https://latex.codecogs.com/gif.latex?P(A|B)=&space;\frac{P(B|A)*P(A)}{P(B)}" title="P(A|B)= \frac{P(B|A)*P(A)}{P(B)}" />
