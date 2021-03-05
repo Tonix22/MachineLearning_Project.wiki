@@ -49,9 +49,7 @@ Evento B dado A
 
 Podemos Igular ambas ecuaciones con el siguiente termino
 
-<img src="https://latex.codecogs.com/gif.latex?P(B\cap&space;A)&space;=&space;P(A\cap&space;B)" title="P(B\cap A) = P(A\cap B)" />
-
-<img src="https://latex.codecogs.com/gif.latex?P(A|B)*P(B)=&space;P(B|A)*P(A)" title="P(A|B)*P(B)= P(B|A)*P(A)" />
+<img src="https://latex.codecogs.com/gif.latex?P(A\cap&space;B)=P(B\cap&space;A)" title="P(A\cap B)=P(B\cap A)" />
 
 **Theorema de bayes**
 
