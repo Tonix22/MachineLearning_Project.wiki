@@ -33,7 +33,9 @@ P(A|B3) = 0.
 ## Teorema de Bayes
 
 Segun la fenomenologia, es cómun preguntar la probabilidad de un effecto dado una causa, pero se puede invertir el analisis?
-puedo yo preguntar cual sera la probabiliad de mi causa si llegara a tener un efecto?. Estariamos de cierta forma anticipando de cierta forma. Para esto surge el teorema de bayes. 
+puedo yo preguntar cual sera la probabiliad de mi causa si llegara a tener un efecto?. Estariamos de cierta forma anticipando. Para esto surge el teorema de bayes. 
+
+[[images/Visualizacionbayes.png| height = 80px]]
 
 
 
