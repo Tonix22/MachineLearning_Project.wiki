@@ -60,5 +60,9 @@ Se genera la igualdad de ambas por la intersección
 <img src="https://latex.codecogs.com/gif.latex?P(A|B)=&space;\frac{P(B|A)*P(A)}{P(B)}" title="P(A|B)= \frac{P(B|A)*P(A)}{P(B)}" />
 
 
+## ¿Como generar las probabilidades?
 
+<img src="https://latex.codecogs.com/gif.latex?P&space;=&space;\frac{Casos\quad&space;Favorables}{Casos\quad&space;posibles}" title="P = \frac{Casos\quad Favorables}{Casos\quad posibles}" />
+
+Dado la siguiente ecuación podemos pensar de la siguiente forma, tengo un escenario o juego con cierto numero de posibles movidas, las cuales pueden estar acotadas por una cierta estrategia. Para saber el numero de casos favorables, es necesario correr multiples veces el mismo escenario, para saber cuantas veces se cumple dicha condicion y cuantas no, de esta forma iremos calculando las probabilidades.  
 
