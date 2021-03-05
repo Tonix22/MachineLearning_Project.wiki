@@ -66,7 +66,12 @@ Se genera la igualdad de ambas por la intersección
 
 Dado la siguiente ecuación podemos pensar de la siguiente forma, tengo un escenario o juego con cierto numero de posibles movidas, las cuales pueden estar acotadas por una cierta estrategia. Para saber el numero de casos favorables, es necesario correr multiples veces el mismo escenario, para saber cuantas veces se cumple dicha condicion y cuantas no, de esta forma iremos calculando las probabilidades.  
 
-## D-Separation
+## Redes bayesianas
+Las aristas representan dependencias condicionales; los nodos que no se encuentran conectados representan variables las cuales son condicionalmente independientes de las otras. Cada nodo tiene asociado una función de probabilidad que toma como entrada un conjunto particular de valores de las variables padres del nodo y devuelve la probabilidad de la variable representada por el nodo.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Red_Bayesiana_Simple.png" alt="drawing" width="600"/>
+
+### D-Separation
 Esta definición puede ser más general mediante la definición de la "d" de separación de dos nodos, donde d es direccional
 
 
