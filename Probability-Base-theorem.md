@@ -1,4 +1,9 @@
 # Redes bayesianas
+
+## Notación
+
+<img src="https://latex.codecogs.com/gif.latex?P(x,y)&space;=&space;P(x\cap&space;y)" title="P(x,y) = P(x\cap y)" />
+
 ## Conditional Probability 
 
 **Diagrama de conjuntos**
@@ -84,6 +89,8 @@ Sea P un camino (es decir, una colección de aristas, que es como un camino, per
 3. P contiene una convergencia, x ... →  m ← … y de manera tal que el nodo medio de m está en Z.
 
 Así, u y v se dice que están d-separados por Z si todas las rutas entre ellos son d-separados. Si U y V no son d-separados, se les llama d-conectado. 
+
+
 
 
 
